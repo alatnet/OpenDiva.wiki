@@ -20,6 +20,6 @@ The data file branch sets up folder structure for assets and does initial config
 After downloading both the branch and data files, Open Diva must be set as the default project to compile.  
 To do this, open up the Project Configurator, click on OpenDiva and click on the "Set as default" blue button in the top right corner of the Configurator.
 
-5. Compile.
+5. Compile.  
 Finally to compile, follow the normal lumberyard procedure like you would to compile any other program.  
 First you would run "lmbr_waf.bat configure" then use either Visual Studio to deal with compiling or go through command line with lmbr_waf which when run with the "--help" flag will show you what to do.
