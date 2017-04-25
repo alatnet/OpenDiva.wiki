@@ -2,7 +2,7 @@ Compiling is broken down in the following:
 1. Download and install Lumberyard.  
 Go to https://aws.amazon.com/lumberyard/ and download the latest version of lumberyard.  
 Open Diva developers will strive to make sure that it will compile to the latest version of lumberyard.  
-After downloading it, install it to an easily accessible path, e.g. "C:\Amazon"  
+After downloading it, install it to an easily accessible path, e.g. "C:\Amazon" and install all the sdk's it requires, including the FFMpeg sdk and libav sdk (for the video playback gem).
 
 2. Checkout branch.  
 Once lumberyard is installed, go into <ly version>/dev/Code and create a folder called "OpenDiva".  
