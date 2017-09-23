@@ -1,8 +1,8 @@
-All lyrics for a song reside in its Lyrics folder at the root of the song itself (Refer to \"How to create a song\" for the folder structure).
+All lyrics for a song reside in its Lyrics folder at the root of the song itself (Refer to \"[How to create a song](How-to-create-a-new-song.)\" for the folder structure).
 
 A default.xml lyrics file is required which is the lyrics of the song in its native language, i.e. if it's a japanese song then the lyrics in default.xml are in japanese.
 
-For translations, the file name requirements are relaxed more than the GroupInfo or SongInfo translations referred in \"How to create a song\".
+For translations, the file name requirements are relaxed more than the GroupInfo or SongInfo translations referred in \"[How to create a song](How-to-create-a-new-song.)\".
 
 All lyrics file structure are the same except for which language they are in for translation purposes.
 
