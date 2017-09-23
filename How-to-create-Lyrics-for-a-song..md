@@ -6,7 +6,7 @@ For translations, the file name requirements are relaxed more than the GroupInfo
 
 All lyrics file structure are the same except for which language they are in for translation purposes.
 
-```
+```xml
 <lyrics lang="ja" author="Test" version="1">
   <desc>TEST DESCRIPTION</desc> <!--- (optional) -->
   <setup>
