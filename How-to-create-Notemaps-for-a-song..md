@@ -56,9 +56,9 @@ This sets the initial note speed of the notemap.
 The \"\<note\>\" tag is used for a single hit note where as the \"\<hold\>\" tag is used for hold notes.  
 \"type\" attribute is used to describe what type of note it is which are as followed:
 - \"cross\"/\"x\"/\"X\" - cross note
-- \"circle\"/\"o\"/\"O\" - cross note
-- \"square\"/\"[]\" - cross note
-- \"triangle\"/\"/\\\" - cross note
+- \"circle\"/\"o\"/\"O\" - circle note
+- \"square\"/\"[]\" - square note
+- \"triangle\"/\"/\\\" - triangle note  
 More note types are implemented but the system cannot read the type attributes for them at the moment.
 
 An optional \"section\" attribute is to describe if that note belongs to a tech or chance time section with \"tech\" or \"chance\" used for it respectively.  
