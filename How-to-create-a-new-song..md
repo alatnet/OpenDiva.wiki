@@ -28,7 +28,7 @@ Notes:
 For music, either vocal+melody (prefered) or song will be used.
 ```
 ### GroupInfo Folder
-```
+```xml
 <group lang="en">
   <name>Test Group</name>
   <desc>Test</desc>
@@ -44,7 +44,7 @@ The \"art.dds\" file is an optional \"album art\" for the group if a menu suppor
 
 ### SongInfo Folder
 **Global.xml:**
-```
+```xml
 <song>
   <!-- Total length of the song in seconds --> <!-- required -->
   <length>9</length>
@@ -84,7 +84,7 @@ With an attribute of \"lib\" in the music tab allow for the song to use that par
 Within the music tag are tags representing overrides for which music file to use with vocal & melody preferred over song.
 
 **Song Translation xml:**
-```
+```xml
 <song lang="en">
   <!-- song name -->
   <name>Test</name>
