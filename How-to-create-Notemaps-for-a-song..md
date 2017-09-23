@@ -67,6 +67,7 @@ The \"\<hold\>\" tag requires a \"time1\" and \"time2\" attribute which refers t
 
 In each note tag, there is a tag of either \"\<line\>\" or \"\<bcurve\>\" that describes the path the note should take.  
 Each path tag requires a \"pos\" and \"angle\" attribute where pos is where the note is to be when it's hit and angle is the angle the path should take when heading to pos in degrees.  
+Do note that the display area is 1280 x 720 and that the note is centered on that position.  
 The \"\<line\>\" tag is used for straight lines where as the \"\<bcurve\>\" is used for bezier curve paths.  
 While the line tag doesnt need additional data to function, the bcurve tag requires \"ctrDist1\" and \"ctrDist2\".  
 ctrDist1 is the distance between the start position (which is automatically calculated) and ending position (which is given with the pos attribute) from a scale of 0.0 and 1.0, but can go beyond the bounds of the scale, which is not recommended.  
