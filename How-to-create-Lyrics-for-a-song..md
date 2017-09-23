@@ -34,7 +34,8 @@ You can have no text within the line tag to clear out the lyric that is currentl
 Subtext is a feature that allows for translations of objects within a 3D PV or video but can also be used for lyrics as well.  
 To start off you use a \"\<subtext\>\" tag with its content being the translated object or lyric.  
 The attributes, \"start\" and \"end\", are when the subtext should be displayed and when it should stop being displayed in seconds.  
-The \"pos\" attribute refers to where on the screen should the subtext be displayed.  Do note that the display area is 1280 x 720 and that the text is centered on that position.  
+The \"pos\" attribute refers to where on the screen should the subtext be displayed.  
+Do note that the display area is 1280 x 720 and that the text is centered on that position.  
 The \"rot\" attribute refers to the rotation of of the text in degrees.  
 The \"font\" attribute refers to the font alias that is used in the setup tags where the \"effect\" attribute refers to the effect index within the font's xml file.  
 The \"color\" attribute refers to the color alias that is used in the setup tags.  
