@@ -9,7 +9,7 @@ At the end of a song , the fade out is delayed for up to 2 seconds.
 Transitions to/from tech/chance are notified 2 seconds before the sections are entered.
 
 ### Format
-```
+```xml
 <notemap author="test" difficulty="1" version="1">
   <desc>TEST</desc>
   
