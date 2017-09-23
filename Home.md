@@ -2,7 +2,7 @@ Welcome to the Open Diva wiki!
 
 Over time this wiki will be filled with information on how Open Diva works.
 
-### What each branch is.
+### What each branch is
 * release - Stable releases, minimal to no bugs.  
 Recommended for gameplay.
 * beta - Unstable releases, may contain bugs to be fixed.  
