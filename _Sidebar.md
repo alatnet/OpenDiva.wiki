@@ -8,6 +8,8 @@
 ### [Main Menus][newMainMenu]
 ### [Huds][newHud]
 # Development
+### [Judges][newJudge]
+### [Notes][newNotes]
 
 [home]: https://github.com/alatnet/OpenDiva/wiki/
 [requirements]: https://github.com/alatnet/OpenDiva/wiki/Build-Requirements
@@ -16,3 +18,5 @@
 [newNotemaps]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-Notemaps-for-a-song
 [newMainMenu]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-a-Main-Menu
 [newHud]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-a-Hud
+[newJudge]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-a-Judge
+[newNotes]: https://github.com/alatnet/OpenDiva/wiki/How-to-add-new-note-types
