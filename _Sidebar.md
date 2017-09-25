@@ -2,11 +2,11 @@
 # Building Open Diva
 * [Requirements][requirements]
 # Creating content
-## [Songs][newSong]
+### [Songs][newSong]
 * [Lyrics][newLyrics]
 * [Notemaps][newNotemaps]
-## [Main Menus][newMainMenu]
-## [Huds][newHud]
+### [Main Menus][newMainMenu]
+### [Huds][newHud]
 
 [home]: https://github.com/alatnet/OpenDiva/wiki/
 [requirements]: https://github.com/alatnet/OpenDiva/wiki/Build-Requirements
