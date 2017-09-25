@@ -110,9 +110,9 @@ Each tag within the tag group is customizable and the list above only represents
 Finally, you can have song art for the song using an \"art.dds\" file within the SongInfo folder if a menu supports this feature.
 
 ### Lyrics
-Refer to the [Lyrics](How-to-create-Lyrics-for-a-song.) page.
+Refer to the [Lyrics](How-to-create-Lyrics-for-a-song) page.
 ### NoteMaps
-Refer to the [NoteMaps](How-to-create-Notemaps-for-a-song.) page.
+Refer to the [NoteMaps](How-to-create-Notemaps-for-a-song) page.
 ### Misc
 The \"bg.dds\" is an optional feature to have a background for the song to play if there is no 3D PV or video used for the song.  Please note that this will cover the ENTIRE background so if you do have a 3D PV or video, it will cover it.
 
