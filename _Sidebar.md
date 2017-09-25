@@ -7,6 +7,7 @@
 * [Notemaps][newNotemaps]
 ### [Main Menus][newMainMenu]
 ### [Huds][newHud]
+# Development
 
 [home]: https://github.com/alatnet/OpenDiva/wiki/
 [requirements]: https://github.com/alatnet/OpenDiva/wiki/Build-Requirements
