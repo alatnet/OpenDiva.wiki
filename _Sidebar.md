@@ -7,6 +7,7 @@
 * [Notemaps][newNotemaps]
 ### [Main Menus][newMainMenu]
 ### [Huds][newHud]
+### [Styles][newStyle]
 # Development
 ### [Judges][newJudge]
 ### [Notes][newNotes]
@@ -20,3 +21,4 @@
 [newHud]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-a-Hud
 [newJudge]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-a-Judge
 [newNotes]: https://github.com/alatnet/OpenDiva/wiki/How-to-add-new-note-types
+[newStyle]: https://github.com/alatnet/OpenDiva/wiki/How-to-create-a-Style
