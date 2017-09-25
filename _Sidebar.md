@@ -8,6 +8,10 @@
 ### [Main Menus][newMainMenu]
 ### [Huds][newHud]
 ### [Styles][newStyle]
+* Effects
+* Fonts
+* Notes
+* Tails
 # Development
 ### [Judges][newJudge]
 ### [Notes][newNotes]
